@@ -3274,5 +3274,45 @@
       "lng": -111.9769567,
       "contributor": "luna0607"
     }
+  ],
+  "BV1M8Wd6eEwp": [
+    {
+      "place_name": "比灵斯",
+      "google_maps_url": "https://www.google.com/maps/place/Billings,+MT/@45.7810613,-108.6549413,26517m/data=!3m2!1e3!4b1!4m6!3m5!1s0x53486f8888fa9d97:0x373556d4f179b550!8m2!3d45.7827769!4d-108.5045938!16zL20vMHg0NHE?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D",
+      "comment": "",
+      "lat": 45.7810613,
+      "lng": -108.6549413,
+      "contributor": "luna0607"
+    }
+  ],
+  "BV1uzsm6EE1B": [
+    {
+      "place_name": "Beatrice",
+      "google_maps_url": "https://www.google.com/maps/place/Shanghai+Inn+Chinese+Restaurant/@40.2661014,-96.7455003,907m/data=!3m2!1e3!4b1!4m6!3m5!1s0x87966804b0d75b11:0xdb35e305c892360e!8m2!3d40.2661014!4d-96.7429254!16s%2Fg%2F1th28xk6?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D",
+      "comment": "",
+      "lat": 40.2661014,
+      "lng": -96.7455003,
+      "contributor": "luna0607"
+    }
+  ],
+  "BV1rwk8zrEGZ": [
+    {
+      "place_name": "比尤特",
+      "google_maps_url": "https://www.google.com/maps/place/Butte,+MT/@45.904579,-112.9673783,105834m/data=!3m2!1e3!4b1!4m6!3m5!1s0x535a3f36d0ef3cd1:0xb5cd681d4d4f9799!8m2!3d46.0038232!4d-112.5347775!16zL20vMDFtMnYy?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D",
+      "comment": "",
+      "lat": 45.904579,
+      "lng": -112.9673783,
+      "contributor": "luna0607"
+    }
+  ],
+  "BV1NgCvzvEMK": [
+    {
+      "place_name": "德克萨卡纳",
+      "google_maps_url": "https://www.google.com/maps/place/Texarkana,+AR+71854/@33.4334328,-94.0618923,31731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x86346d149b77e901:0x55da205a08489d0e!8m2!3d33.4304827!4d-94.0361745!16zL20vMGQ5el95?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D",
+      "comment": "",
+      "lat": 33.4334328,
+      "lng": -94.0618923,
+      "contributor": "luna0607"
+    }
   ]
 }
