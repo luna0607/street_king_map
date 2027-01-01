@@ -3314,5 +3314,15 @@
       "lng": -94.0618923,
       "contributor": "luna0607"
     }
+  ],
+  "BV1eP2UzoEn2": [
+    {
+      "place_name": "Elko",
+      "google_maps_url": "https://www.google.com/maps/place/Elko,+NV+89801/@40.8479736,-115.8078346,12057m/data=!3m2!1e3!4b1!4m6!3m5!1s0x80a604b5190c8f0d:0xd855b1e9c405f689!8m2!3d40.8436459!4d-115.7526187!16zL20vMHhjd3g?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+      "comment": "",
+      "lat": 40.8479736,
+      "lng": -115.8078346,
+      "contributor": "luna0607"
+    }
   ]
 }
